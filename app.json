@@ -1,0 +1,46 @@
+{
+  "id": "60b37211-31dd-4fa0-a91e-72026f03ec75",
+  "name": "SALQualityCheck",
+  "publisher": "Netsmartz LLC",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies":[ 
+    {
+    "id": "a3b03edf-3f59-46a5-9644-a1f4a6b1d289",
+    "name": "ProjectPro - A construction vertical (Global)",
+    "publisher": "Netsmartz LLC",
+    "version": "26.0.5.34832"
+  },
+   {
+    "id": "c60cfa4e-7116-401b-b921-ad395919a6a0",
+    "name": "SAL Customizations",
+    "publisher": "Netsmartz LLC",
+    "version": "1.0.0.1"
+  }
+],
+
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 99999
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
